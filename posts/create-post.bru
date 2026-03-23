@@ -1,0 +1,24 @@
+meta {
+  name: Create Post
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{BASE_URL}}/posts
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+  Accept: application/json
+}
+
+body:json {
+  {
+    "title": "Hello Bruno",
+    "body": "Testing version control with Bruno and Git",
+    "userId": 1
+  }
+}
